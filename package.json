@@ -2,7 +2,7 @@
   "name": "smartbus-ai",
   "version": "0.1.0",
   "private": true,
-  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "lint": "eslint ." },
+  "scripts": { "typecheck": "tsc --noEmit --incremental false", "dev": "next dev", "build": "next build", "start": "next start", "lint": "eslint ." },
   "dependencies": {
     "@supabase/ssr": "^0.6.1",
     "@supabase/supabase-js": "^2.57.4",
